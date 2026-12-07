@@ -29,6 +29,7 @@
 | Pulido para TikTok/Reels (efectos, plantillas de moda, audio en tendencia) | **Manual** | **CapCut** (Carlos) con el paquete de edición §3-C |
 | Corregir lo que se dijo editando texto, muletillas, sonido de estudio | **Manual** | **Descript** (Carlos) con el paquete §3-C |
 | Narración en off (sin que Carlos grabe) | **Voz** | ElevenLabs (§4) |
+| B-roll de stock gratis (ciudad, obra, oficina, gente) insertado sobre el video sin tocar el audio | **Stock gratis** | Skill **`b-roll`** (`.claude/skills/b-roll/`): Pixabay/Pexels/Unsplash + ffmpeg. Probar antes que la IA (cuesta $0). Requiere API keys gratis y permitir esos dominios en el entorno |
 | B-roll que no se puede filmar (planos genéricos, conceptos) | **IA generativa** | ElevenLabs `creative_generate_video` (cuesta créditos; `estimate_only` primero). Higgsfield sin saldo |
 | Miniatura, portada, gráfico para el post del video | **Diseño** | Canva (brand kit) o skill `image` |
 | Copy del post que acompaña el video | **Texto** | `linkedin-content` / `li-post` (Carlos, PLL) · `brand-hyc` (HYC) |
