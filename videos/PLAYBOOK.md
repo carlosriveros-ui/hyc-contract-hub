@@ -30,6 +30,10 @@
 | Corregir lo que se dijo editando texto, muletillas, sonido de estudio | **Manual** | **Descript** (Carlos) con el paquete §3-C |
 | Narración en off (sin que Carlos grabe) | **Voz** | ElevenLabs (§4) |
 | B-roll de stock gratis (ciudad, obra, oficina, gente) insertado sobre el video sin tocar el audio | **Stock gratis** | Skill **`b-roll`** (`.claude/skills/b-roll/`): Pixabay/Pexels/Unsplash + ffmpeg. Probar antes que la IA (cuesta $0). Requiere API keys gratis y permitir esos dominios en el entorno |
+| Gráficos animados (motion graphics) sobre un video hablando a cámara, sincronizados con lo que se dice | **Motion B-roll** | Skill **`motion-broll`** (HTML + Playwright + ffmpeg). Colores desde `videos/marcas.json`; logo HYC original |
+| Efectos de sonido y música medidos (beat, -16 LUFS) sobre un video animado | **Sonido** | Skill **`sound-effects`** (librería CC0 incluida; confirmar licencia de la música) |
+| Recortar/aislar persona u objeto del fondo | **Rotoscopia** | Skill **`object-separation`** (SAM 2 local; lento sin GPU) |
+| Promo corta de un producto/app (hype 12–20 s, demo 45–90 s, un plano 10–30 s) | **Explainer** | Skills **`explainer-high-energy`** / **`explainer-default`** / **`explainer-engaging`**. Pensados para software; para HYC la regla sigue siendo Revideo |
 | B-roll que no se puede filmar (planos genéricos, conceptos) | **IA generativa** | ElevenLabs `creative_generate_video` (cuesta créditos; `estimate_only` primero). Higgsfield sin saldo |
 | Miniatura, portada, gráfico para el post del video | **Diseño** | Canva (brand kit) o skill `image` |
 | Copy del post que acompaña el video | **Texto** | `linkedin-content` / `li-post` (Carlos, PLL) · `brand-hyc` (HYC) |
