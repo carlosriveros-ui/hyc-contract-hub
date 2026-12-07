@@ -1,0 +1,23 @@
+1
+00:00:00,400 --> 00:00:04,400
+Todo proyecto empieza con un plano.
+
+2
+00:00:04,500 --> 00:00:08,700
+REV. 0 · Línea base aprobada.
+
+3
+00:00:10,600 --> 00:00:15,800
+Cambios que llegan sin pasar por nadie.
+
+4
+00:00:19,400 --> 00:00:22,900
+¿Quién evaluó el impacto?
+
+5
+00:00:23,400 --> 00:00:28,700
+Cada cambio se evalúa: alcance, tiempo y costo.
+
+6
+00:00:31,600 --> 00:00:37,000
+Lidera proyectos con criterio y propósito.

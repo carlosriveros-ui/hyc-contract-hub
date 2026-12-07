@@ -1,0 +1,18 @@
+Control de cambios — Project Leader Lab (prueba de estilo Blueprint)
+
+Herramienta y estilo
+- Lemo-Opuscar, estilo "Blueprint" (github.com/lemomo-ai/lemo-opuscar). Código MIT; guías de estilo CC BY 4.0.
+  draw.js y paper.js y las funciones de foley de mix.py vienen adaptados del demo Blueprint (MIT).
+
+Fuentes (SIL Open Font License 1.1, ver fonts/OFL.txt)
+- Architects Daughter — Kimberly Geswein (Google Fonts)
+- B612 — Airbus / Intactile Design (Google Fonts)
+
+Música
+- Partitura original (score.py). Muestras CC0: Versilian Community Sample Library (Versilian Studios) — clave, arpa, glockenspiel.
+
+Sonido
+- Foley sintetizado por código (sin grabaciones de terceros). Sin voz.
+
+Imágenes
+- Todo dibujado por código. Sin generación de imágenes ni material de stock.
