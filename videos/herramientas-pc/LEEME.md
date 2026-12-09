@@ -75,6 +75,36 @@ virtual (`python -m venv .venv`).
 
 ---
 
+## 3. Visual Style Builder — desarmar el estilo visual de un video
+
+- Repo: https://github.com/KallawayContent/visual-style-builder (MIT)
+- Le pasas un video corto (o un enlace de Instagram, TikTok o YouTube) y lo separa en 7 capas en 3D,
+  midiendo del video real: formato, B-roll y dónde va, subtítulos y tipografía, ritmo de cortes,
+  movimiento, encuadre de la persona, color y luz. Puedes guardar partes de varios videos y
+  combinarlas en un "estilo propio", y exportar una guía de estilo (PNG en zip, o JSON).
+- Todo corre en el PC, sin cuenta, sin API de pago y sin subir nada. Mac o Windows 10/11.
+- Espacio: unos 3-4 GB. Un video de 47 s tarda 3-6 minutos (más rápido con tarjeta NVIDIA).
+- Solo analizar videos que se tenga derecho a usar (el enlace se descarga con yt-dlp).
+- Sirve para estudiar referencias y definir el estilo de Carlos Riveros / Project Leader Lab.
+  Es parecido a `rea-video`, pero se centra en el estilo visual y no en cómo se hizo.
+
+### Instalación (una línea)
+Mac (Terminal):
+```sh
+curl -fsSL https://raw.githubusercontent.com/KallawayContent/visual-style-builder/main/install.sh | zsh
+```
+Windows (PowerShell):
+```powershell
+irm https://raw.githubusercontent.com/KallawayContent/visual-style-builder/main/install.ps1 | iex
+```
+Tarda 5-15 minutos y abre el sitio en el navegador. Se instala en la carpeta `visual-style-builder`
+del usuario; para quitarlo se borra esa carpeta.
+Más prudente: clonar el repo, leer `install.sh` o `install.ps1` y correr `setup.sh` / `setup.cmd`
+y luego `start.sh` / `start.cmd`. Si algo falla, el repo trae `AGENT_SETUP.md` para que un
+agente lo arregle.
+
+---
+
 ## Cuando tengas el PC
 
 Abre una sesión con Claude Code en `hyc-contract-hub` y dile cuál quieres usar.
